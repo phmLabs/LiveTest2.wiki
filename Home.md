@@ -1,0 +1,1 @@
+Welcome to the LiveTest2 wiki!
