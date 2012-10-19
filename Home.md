@@ -1,1 +1,1 @@
-Welcome to the LiveTest2 wiki!
+LiveTest2, digga.
