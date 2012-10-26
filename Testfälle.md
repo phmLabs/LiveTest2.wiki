@@ -24,18 +24,18 @@ Alternativ können Sie natürlich auch LiveTest von github forken, eigene Testf�
 
 ## Http
 
-* **ExpectedStatusCode** 
-* **LoadTime**
-* **SuccessfulStatusCode**
+* **ExpectedStatusCode** Überprüft den HTTP-Status-Code einer Anfrage.
+* **LoadTime** Überprüft, ob die Ladezeit einer Seite in einem bestimmten Rahmen liegt.
+* **SuccessfulStatusCode** Überprüft, ob der Http-Status-Code einer Seite kleiner als 400 ist.
 
 ### Http | Header
 
-* **Exists**
-* **FieldValueEquals**
+* **Exists** Überprüft, ob ein bestimmter Http-Header existiert.
+* **FieldValueEquals** Überprüft den Inhalt eines definierten Header-Feldes.
 
 ### Http | Header | Cache
 
-* **CacheControlDirectivesExists**
+* **CacheControlDirectivesExists** Überprüft die Cache-Control-Direktiven auf Existenz.
 
 ## Json
 
