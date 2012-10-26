@@ -1,9 +1,6 @@
-<pre>DefaultDomain: http://www.bym.de/
+<pre>DefaultDomain: http://www.phmlabs.de/
 
 MemoryLimit: 512M
-
-Http:
-  timeout: 5
 
 Listener:
 
@@ -12,12 +9,10 @@ Listener:
     parameter:
       format:
         class: LiveTest\Packages\Reporting\Format\Html
-        parameter:
-          template: html2.php
       writer:
         class: LiveTest\Packages\Reporting\Writer\File
         parameter:
-          filename: ../test-reports/livetest.html
+          filename: /tmp/livetest.html
 
   Report_JUnit_File:
    class: LiveTest\Packages\Reporting\Listeners\Report
@@ -27,4 +22,4 @@ Listener:
     writer:
      class: LiveTest\Packages\Reporting\Writer\File
      parameter:
-      filename: ../test-reports/livetest.xml</pre>
+      filename: /tmp/livetest.xml</pre>
