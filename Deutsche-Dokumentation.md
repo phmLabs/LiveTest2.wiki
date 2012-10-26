@@ -11,5 +11,17 @@ Um zu prüfen, ob die Software korrekt installiert wurde empfiehlt es sich LiveT
 
 <pre>
 cd /path/to/LiveTest2
-./bin/LiveTest --testsuite /src/examples/testsuite.yml --config src/examples/config.yml
+./bin/LiveTest --testsuite src/examples/testsuite.yml --config src/examples/config.yml
+</pre>
+
+Sollte die Ausgabe ähnlich dieser aussehen, haben sie die Software erfolgreich installiert.
+
+<pre>
+LiveTest 2.0.0 Pre-Alpha by Nils Langner
+
+  Default Domain  : http://www.google.com
+  Start Time      : 2012-10-26 09:56:25
+
+  Number of URIs  : 6
+  Number of Tests : 6
 </pre>
