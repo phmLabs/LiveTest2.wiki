@@ -4,35 +4,19 @@
  TextPresent_body:
   TestCase: LiveTest\TestCase\General\Html\TextPresent
   Parameter:
-   text: "unpresent_text"
+   text: "Headline"
   UseSessions:
    - sessionname1
-   - default
-
- TextPresent_body:
-  TestCase: LiveTest\TestCase\General\Html\TextPresent
-  Parameter:
-   text: "cookie_number_1"
-  UseSessions:
-   - sessionname1
-   - default
 
 Sessions:
-
- default:
-  #DefaultSession: true
-  AllowCookies: false
-  Pages:
-   - http://livetest.phmlabs.com/test/showRequest.php
-   - { url: http://livetest.phmlabs.com/test/setCookie.php, post: {key: cookie_number_1, value: kekseeee } }
-   - { url: http://livetest.phmlabs.com/test/showRequest.php, get: {test: test } }
 
  sessionname1:
   AllowCookies: true
   Pages:
-   - { url: http://livetest.phmlabs.com/test/showRequest.php } }
-   - { url: http://livetest.phmlabs.com/test/setCookie.php, post: {key: cookie_number_1, value: kekseeee } }
-   - { url: http://livetest.phmlabs.com/test/showRequest.php?test=test }</pre>
+   - { url: http://www.google.com } }
+   - { url: /test/setCookie.php, post: {key: cookie_number_1, value: kekseeee } }
+   - { url: /test/showRequest.php?test=test }</pre>
+
 ## Testfälle
 
 ## Sessions
