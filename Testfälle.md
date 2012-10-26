@@ -2,6 +2,8 @@ LiveTest bringt von Haus aus eine Vielzahl von Testfällen mit. Diese behandeln 
 
 Alternativ können Sie natürlich auch LiveTest von github forken, eigene Testfälle oder Reports erstellen und dann über einen Pull-Request Ihre Ideen nach einem Review zu LiveTest hinzufügen.
 
+[Viele der Testfälle sind bereits in der Dokumentation der Version 1.0 von LiveTest dokumentiert.](https://github.com/phmLabs-Documentation/LiveTest_German/wiki/Erweiterungen|Testf%C3%A4lle)
+
 # Existierende Testfälle
 
 ## Html
