@@ -18,3 +18,5 @@ Listener:
         parameter:
           filename: /tmp/livetest.html
 </pre>
+
+LiveTest2 bietet zusätzlich eine Vielzahl weiterer Konfigurationsmöglichkeiten. Da die Dokumentation hier noch nicht ausreichend genug ist, die Anforderungen, die existieren, einfach als Issue in GitHub eintragen. Wir werden die Dokumentation dann erweitern.
