@@ -29,7 +29,7 @@ Abschließend kann die **Aufrufstrategie** bestimmt werden.
 
 # Task erstellen
 
-Jeder erstelle Plan enthält bereits einen Job, dem ein Ant-Task hinzugefügt werden kann. Hier sind lediglich Ant-Ziel und Ant-Konfiguration einzutragen sowie das Verzeichnis für die Testergebnisse, das bereits in der Konfiguration von LiveTest2 angegeben wurde.
+Jeder erstellte Plan enthält bereits einen Job, dem ein Ant-Task hinzugefügt werden kann. Hier sind lediglich Ant-Ziel und Ant-Konfiguration einzutragen sowie das Verzeichnis für die Testergebnisse, das bereits in der Konfiguration von LiveTest2 angegeben wurde.
 ![Ant Task](http://phmlabs.com/livetest/Job/LiveTest2%20Bamboo%20Task%20erstellen.png)
 
 Der angelegte Testplan kann nun ausgeführt werden.
