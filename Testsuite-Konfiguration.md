@@ -19,6 +19,10 @@ Sessions:
    - /livetest.html
 </pre>
 
+## Sessions
+
+## Session-Gruppen
+
 ## Testfälle
 
 Testfälle werden immer nach dem gleichen Schema konfiguriert. Zuerst wird ein **eindeutiger** Name gewählt, der zur Identifikation dient, um diesen Testfall in den Log-Files wieder zu erkennen. Im folgenden Beispiel wäre dies "TextPresent_body".
@@ -31,8 +35,7 @@ Testfälle werden immer nach dem gleichen Schema konfiguriert. Zuerst wird ein *
   UseSessions:
    - mySession</pre>
 
+Als nächster Schritt wird der Testfall gewählt. Hierbei existieren bereits dutzende Basis-Testfälle, aus denen gewählt werden kann. Im Beispiel wäre dies "LiveTest\TestCase\General\Html\TextPresent", welcher auf das Vorhandensein eines gewöhnlichen Textes prüft.
 
+Falls ein Testfall parametrisiert werden kann, so befinden sich diese Argumente immer im Unterpunkt Parameter. Die gewählte Textprüfung benötigt zum Beispiel den Parameter "text" mit dem angegeben wird, nach welchen String genau gesucht werden soll.
 
-## Sessions
-
-## Session-Gruppen
