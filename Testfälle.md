@@ -17,12 +17,40 @@ Alternativ können Sie natürlich auch LiveTest von github forken, eigene Testf�
 * ValidMarkup
 * XPath
 
-### Dom
+### Html | Dom | XPath
 
-#### XPath
+* Exists
+* Size
 
 ## Http
 
+* ExpectedStatusCode
+* LoadTime
+* SuccessfulStatusCode
+
+### Http | Header
+
+* Exists
+* FieldValueEquals
+
+### Http | Header | Cache
+
+* CacheControlDirectivesExists
+
 ## Json
 
+* Valid
+
 ## Xml
+
+* Valid
+* WellFormed
+
+### Xml | Rss
+
+* Valid
+
+### Xml | Sitemap
+
+* Valid
+* ValidIndex
