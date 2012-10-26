@@ -30,27 +30,27 @@ Alternativ können Sie natürlich auch LiveTest von github forken, eigene Testf�
 
 ### Http | Header
 
-* Exists
-* FieldValueEquals
+* **Exists**
+* **FieldValueEquals**
 
 ### Http | Header | Cache
 
-* CacheControlDirectivesExists
+* **CacheControlDirectivesExists**
 
 ## Json
 
-* Valid
+* **Valid** Überprüft, ob eine gegebene Json-Datei wohlgeformt ist.
 
 ## Xml
 
-* Valid
-* WellFormed
+* **Valid** Überprüft, ob eine gegebene Xml-Datei valide ist.
+* **WellFormed** Überprüft, ob eine gegebene Xml-Datei wohlgeformt ist.
 
 ### Xml | Rss
 
-* Valid
+* **Valid** Überprüft, ob eine gegebene Rss-Datei valide ist.
 
 ### Xml | Sitemap
 
-* Valid
-* ValidIndex
+* **Valid** Überprüft, ob eine gegebene Sitemap-Datei valide ist.
+* **ValidIndex** Überprüft, ob eine gegebene Index-Sitemap-Datei valide ist.
