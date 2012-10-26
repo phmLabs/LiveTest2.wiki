@@ -15,7 +15,7 @@ Die Steuerung von LiveTest2 kann z.B. über das Werkzeug [Ant](http://ant.apache
 
 Anschließend wird das Skript im Repository (z.B. Git, SVN oder CVS) der zu testenden Anwendung abgelegt, z.B. in einem Ordner "Build" im Hauptbverzeichnis der Anwendung.
 
-# Einen Plan anlegen
+# Plan anlegen
 
 Mit Klick auf "Create Plan" und dann "Create New Plan", wird ein neuer Testplan angelegt und die **Plan Details** (frei wählbare, sprechende Bezeichner für Projekt und Plan) können festgelegt werden.
 ![Plan Details](http://phmlabs.com/livetest/Plan/LiveTest2%20Bamboo%20Plan%20Plan%20Details.png)
@@ -27,7 +27,7 @@ Im Abschnitt **Source Repository** wird die Url des Repositories eingetragen, in
 Abschließend kann die **Aufrufstrategie** bestimmt werden. 
 ![Aufruf Strategie](http://phmlabs.com/livetest/Plan/LiveTest2%20Bamboo%20Plan%20Build%20Strategy.png)
 
-# Einen Task erstellen
+# Task erstellen
 
 Jeder erstelle Plan enthält bereits einen Job, dem ein Ant-Task hinzugefügt werden kann. Hier sind lediglich Ant-Ziel und Ant-Konfiguration einzutragen sowie das Verzeichnis für die Testergebnisse, das bereits in der Konfiguration von LiveTest2 angegeben wurde.
 ![Ant Task](http://phmlabs.com/livetest/Job/LiveTest2%20Bamboo%20Task%20erstellen.png)
