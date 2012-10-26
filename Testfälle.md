@@ -12,21 +12,21 @@ Alternativ können Sie natürlich auch LiveTest von github forken, eigene Testf�
 * **RegExOccurence** Vergleicht die Anzahl des Vorkommens eines regulären Ausdrucks mit einem definierten Wert.
 * **RegExPresent** Überprüft, ob ein regulärer Ausdruck in einem HTML-Dokument vorkommt.
 * **Size** Überprüft, ob sich die Größe der Seite in einem definierten Rahmen befindet.
-* TextNotPresent
-* TextPresent
-* ValidMarkup
-* XPath
+* **TextNotPresent** Überprüft, ob ein Text auf einer Seite nicht vorhanden ist.
+* **TextPresent** Überprüft, ob ein Text auf einer Seite vorhanden ist.
+* **ValidMarkup** Überprüft, ob es sich um ein gültiges HTML-Dokument handelt.
+
 
 ### Html | Dom | XPath
 
-* Exists
-* Size
+* **Exists** Überprüft, ob ein definierter XPath existiert. 
+* **Size** Überprüft, ob die Größe eines angegebenen XPaths in einem bestimmten Rahmen ist.
 
 ## Http
 
-* ExpectedStatusCode
-* LoadTime
-* SuccessfulStatusCode
+* **ExpectedStatusCode** 
+* **LoadTime**
+* **SuccessfulStatusCode**
 
 ### Http | Header
 
