@@ -36,7 +36,7 @@ Um einen eigenen Testlauf zu spezifizieren, müssen zwei Konfigurationdateien er
 
 # Testfälle
 Testfälle sind der Kern von LiveTest2. Dabei wurde besonderer Wert darauf gelegt, dass das Basisset für Webapplikationen bereits mit der Software ausgeliefert wird. Zusätzlich lassen sich mit wenig Aufwand und PHP-Kentnissen eigenen Testfälle schreiben.
-* [Liste der existierenden Testfälle](test)
+* [Liste der existierenden Testfälle](Testfälle)
 
 # Anbinden an einen Continuous-Integration-Server
 LiveTest2 kann dazu verwendet werden kontinuierlich die entwickelte Applikation zu überwachen. Hierzu wird empfohlen einen Continuous-Integration-Server zu verwenden. 
