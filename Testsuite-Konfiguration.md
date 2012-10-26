@@ -39,4 +39,4 @@ Als nächster Schritt wird der Testfall gewählt. Hierbei existieren bereits dut
 
 Falls ein Testfall parametrisiert werden kann, so befinden sich diese Argumente immer im Unterpunkt Parameter. Die gewählte Textprüfung benötigt zum Beispiel den Parameter "text" mit dem angegeben wird, nach welchen String genau gesucht werden soll.
 
-Um den definierten Test 
+Um dem definierten Test Sessions zuzuordnen, wird der "UseSessions"-Schlüssel verwendet, dem alle genutzten Sessions mitgegeben werden.
