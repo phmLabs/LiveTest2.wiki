@@ -21,6 +21,18 @@ Sessions:
 
 ## Testfälle
 
+Testfälle werden immer nach dem gleichen Schema konfiguriert. Zuerst wird ein **eindeutiger** Name gewählt, der zur Identifikation dient, um diesen Testfall in den Log-Files wieder zu erkennen. Im folgenden Beispiel wäre dies "TextPresent_body".
+
+<pre>TestCases:
+ TextPresent_body:
+  TestCase: LiveTest\TestCase\General\Html\TextPresent
+  Parameter:
+   text: "Headline"
+  UseSessions:
+   - mySession</pre>
+
+
+
 ## Sessions
 
 ## Session-Gruppen
