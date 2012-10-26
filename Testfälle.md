@@ -6,12 +6,12 @@ Alternativ können Sie natürlich auch LiveTest von github forken, eigene Testf�
 
 ## Html
 
-* IdPresent
-* IncludesAvailable
-* RegExNotPresent
-* RegExOccurence
-* RegExPresent
-* Size
+* **IdPresent** Überprüft, ob eine bestimmte CSS-Id vorhanden ist.
+* **IncludesAvailable** Überprüft, ob alle inkludierten Dateien auch vorhanden sind. Dies können sowohl CSS-, Bild-, als auch JavaScript-Dateien sein.
+* **RegExNotPresent** Überprüft, ob ein regulärer Ausdruck nicht in einem HTML-Dokument vorkommt.
+* **RegExOccurence** Vergleicht die Anzahl des Vorkommens eines regulären Ausdrucks mit einem definierten Wert.
+* **RegExPresent** Überprüft, ob ein regulärer Ausdruck in einem HTML-Dokument vorkommt.
+* **Size** Überprüft, ob sich die Größe der Seite in einem definierten Rahmen befindet.
 * TextNotPresent
 * TextPresent
 * ValidMarkup
