@@ -30,7 +30,7 @@ LiveTest 2.0.0 Pre-Alpha by Nils Langner
 
 Um einen eigenen Testlauf zu spezifizieren, müssen zwei Konfigurationdateien erstellt werden. 
 
-* **config** Die LiveTest-Konfigurationsdatei wird dazu verwendet das Tool zu konfigurieren. Hier können beispielsweise Einstellungen zum Logging gemacht oder Pfade angepasst werden. [Erstellen einer LiveTest-Konfigurationdaten](http://www.phmlabs.com)
+* **config** Die LiveTest-Konfigurationsdatei wird dazu verwendet das Tool zu konfigurieren. Hier können beispielsweise Einstellungen zum Logging gemacht oder Pfade angepasst werden. [Erstellen einer LiveTest-Konfigurationdaten](https://github.com/phmLabs/LiveTest2/wiki/LiveTest-Konfiguration)
 
 * **testsuite** In der TestSuite-Konfiguration werden die Testfälle und die dazugehörigen URLs definiert. [Erstellen einer TestSuite-Konfigurationdaten](http://www.google.de)
 
