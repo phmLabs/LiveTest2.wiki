@@ -1,6 +1,10 @@
-<pre>DefaultDomain: http://www.phmlabs.de/
+Prinzipiell werden alle Einstellung rund um das Tool in dieser Konfigurationsdatei getätigt. 
 
-MemoryLimit: 512M
+## Beispielkonfiguration
+
+Diese Beispielkonfiguration würde die Testfälle gegen www.phmlabs.com ausführen und dabei die Ergebnisse in eine HTML-Datei unter `/tmp/livetest.html` schreiben.
+
+<pre>DefaultDomain: http://www.phmlabs.de/
 
 Listener:
 
