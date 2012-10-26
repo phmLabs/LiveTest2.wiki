@@ -13,9 +13,9 @@ Sessions:
  sessionname1:
   AllowCookies: true
   Pages:
-   - { url: http://www.google.com } }
-   - { url: /test/setCookie.php, post: {key: cookie_number_1, value: kekseeee } }
-   - { url: /test/showRequest.php?test=test }</pre>
+   - http://www.google.com
+   - /livetest.html
+</pre>
 
 ## Testfälle
 
