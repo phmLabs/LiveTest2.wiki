@@ -25,3 +25,13 @@ LiveTest 2.0.0 Pre-Alpha by Nils Langner
   Number of URIs  : 6
   Number of Tests : 6
 </pre>
+
+# Konfiguration
+
+Um einen eigenen Testlauf zu spezifizieren, müssen zwei Konfigurationdateien erstellt werden. 
+
+* **config** Die LiveTest-Konfigurationsdatei wird dazu verwendet das Tool zu konfigurieren. Hier können beispielsweise Einstellungen zum Logging gemacht oder Pfade angepasst werden.
+
+* **testsuite** 
+
+# Testfälle
