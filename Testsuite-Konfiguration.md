@@ -21,6 +21,8 @@ Sessions:
 
 ## Sessions
 
+Um bestimmte URLs einem Testfall zuzuordnen werden sogenannte Sessions gebildet. Eine Sessions beinhaltet eine oder mehrere Seiten, die als absolute URLs hinterlegt, aber auch relativ angegeben werden können. Relative URLs beziehen sich immer auf die Default-Domain, welche in der [LiveTest-Konfigurationsdatei](LiveTest-Konfiguration) eingegeben wird. 
+
 ## Session-Gruppen
 
 ## Testfälle
