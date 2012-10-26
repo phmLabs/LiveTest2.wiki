@@ -17,13 +17,16 @@ Anschließend wird das Skript im Repository (z.B. Git, SVN oder CVS) der zu test
 
 # Einen Plan anlegen
 
+## Plan Details festlegen
 Mit Klick auf "Create Plan" und dann "Create New Plan", wird ein neuer Testplan angelegt und die Plan Details (frei wählbare, sprechende Bezeichner für Projekt und Plan) können festgelegt werden.
 ![Plan Details](http://phmlabs.com/livetest/Plan/LiveTest2%20Bamboo%20Plan%20Plan%20Details.png)
 
+## Anwendungs-Repository festlegen
 Im Abschnitt Source Repository wird die Url des Repositories eingetragen, in welchem im Abschnitt "Ein Ant-Skript erstellen" die Ant-Konfiguration abgelegt wurde sowie die Zugangsdaten zum Repository.
 
 ![Source Repository](http://phmlabs.com/livetest/Plan/LiveTest2%20Bamboo%20Plan%20Source%20Repository.png)
 
+## Aufrufstrategie bestimmen
 Abschließend kann die Aufrufstrategie bestimmt werden. 
 ![Aufruf Strategie](http://phmlabs.com/livetest/Plan/LiveTest2%20Bamboo%20Plan%20Build%20Strategy.png)
 
