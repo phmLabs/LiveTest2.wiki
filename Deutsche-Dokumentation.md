@@ -32,6 +32,6 @@ Um einen eigenen Testlauf zu spezifizieren, müssen zwei Konfigurationdateien er
 
 * **config** Die LiveTest-Konfigurationsdatei wird dazu verwendet das Tool zu konfigurieren. Hier können beispielsweise Einstellungen zum Logging gemacht oder Pfade angepasst werden.
 
-* **testsuite** 
+* **testsuite** In der TestSuite-Konfiguration werden die Testfälle und die dazugehörigen URLs definiert.
 
 # Testfälle
