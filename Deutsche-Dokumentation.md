@@ -39,5 +39,6 @@ Testfälle sind der Kern von LiveTest2. Dabei wurde besonderer Wert darauf geleg
 * Liste der existierenden Testfälle
 
 # Anbinden an einen Continuous-Integration-Server
+LiveTest2 kann dazu verwendet werden kontinuierlich die entwickelte Applikation zu überwachen. Hierzu wird empfohlen einen Continuous-Integration-Server zu verwenden. 
 
-Anbinden an Atlassian Bamboo
+* Anbinden an Atlassian Bamboo
