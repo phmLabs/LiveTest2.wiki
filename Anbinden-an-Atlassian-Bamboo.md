@@ -1,6 +1,6 @@
 Bei der Entwicklung von LiveTest2 standen effiziente Schnittstellen und die Produktivität der Anwender im Mittelpunkt. Eine Anbindung an den Continuous Integration Server [Atlassian Bamboo](http://www.atlassian.com/software/bamboo/overview) ist daher sehr einfach möglich.
 
-# Ein Ant-Skript erstellen
+# Ant-Skript erstellen
 
 Die Steuerung von LiveTest2 kann z.B. über das Werkzeug [Ant](http://ant.apache.org/) erfolgen, welches sowohl für einfache als auch komplexere Anwendungsfälle geeignet ist. Eine minimale Ant-Konfiguration enthält den Aufruf der LiveTest2-Anwendung unter Angabe der Konfigurations- und Testsuitedatei sowie je einen Namen für das Ant-Projekt und das Ant-Ziel. Eine Ant-Konfiguration kann z.B. wie folgt aussehen:
 
