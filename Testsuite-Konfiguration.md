@@ -5,7 +5,6 @@ Die Testsuite-Konfiguration beinhaltet alle Informationen zu den zu überprüfen
 Die folgende Beispielkonfiguration würde auf den drei Seiten, die unter der Session "mySession" aufgeführt sind, mit dem Testfall "TextPresent_body" prüfen. Dabei wird auf der HTML-Code der Webseite genommen und nach dem Text "Headline" gesucht. Ist dieser vorhanden, so war der Test erfolgreich.
 
 <pre>TestCases:
-
  TextPresent_body:
   TestCase: LiveTest\TestCase\General\Html\TextPresent
   Parameter:
@@ -14,7 +13,6 @@ Die folgende Beispielkonfiguration würde auf den drei Seiten, die unter der Ses
    - mySession
 
 Sessions:
-
  mySession:
   Pages:
    - http://www.google.com
