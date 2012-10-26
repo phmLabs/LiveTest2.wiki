@@ -35,6 +35,8 @@ Um einen eigenen Testlauf zu spezifizieren, müssen zwei Konfigurationdateien er
 * **testsuite** In der TestSuite-Konfiguration werden die Testfälle und die dazugehörigen URLs definiert. [Erstellen einer TestSuite-Konfigurationdaten](http://www.google.de)
 
 # Testfälle
+Testfälle sind der Kern von LiveTest2. Dabei wurde besonderer Wert darauf gelegt, dass das Basisset für Webapplikationen bereits mit der Software ausgeliefert wird. Zusätzlich lassen sich mit wenig Aufwand und PHP-Kentnissen eigenen Testfälle schreiben.
+* Liste der existierenden Testfälle
 
 # Anbinden an einen Continuous-Integration-Server
 
