@@ -11,5 +11,5 @@ Um zu prüfen, ob die Software korrekt installiert wurde empfiehlt es sich LiveT
 
 <pre>
 cd /path/to/LiveTest2
-.bin/LiveTest --testsuite /src/examples/testsuite.yml --config src/examples/config.yml
+./bin/LiveTest --testsuite /src/examples/testsuite.yml --config src/examples/config.yml
 </pre>
