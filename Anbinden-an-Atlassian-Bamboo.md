@@ -10,13 +10,12 @@ Die Steuerung von LiveTest2 kann z.B. über das Werkzeug Ant erfolgen. Ant ist d
 
 Die Steuerung von LiveTest2 über einen Bamboo-Agent kann sehr einfach über ein ANT-Skript
 
-<pre>
-`<project>`
-  <target name="functional_tests">
-    <exec dir="${basedir}" executable="/app1/cmcwork/LiveTest2/bin/LiveTest">
-      <arg line="--config test/livetest/dev/functional/config.yml"/>
-      <arg line="--testsuite test/livetest/dev/functional/testsuite.yml"/>
-    </exec>
-  </target>
-</project>
-</pre>
+`<project>`<br>
+ &nbsp;`<target name="functional_tests">`<br>
+ &nbsp; &nbsp;`<exec dir="${basedir}" executable="/app1/cmcwork/LiveTest2/bin/LiveTest">`<br>
+ &nbsp; &nbsp; &nbsp;`<arg line="--config test/livetest/dev/functional/config.yml"/>`<br>
+ &nbsp; &nbsp; &nbsp;`<arg line="--testsuite test/livetest/dev/functional/testsuite.yml"/>`<br>
+ &nbsp; &nbsp;`</exec>`<br>
+ &nbsp;`</target>`<br>
+`</project>`
+
