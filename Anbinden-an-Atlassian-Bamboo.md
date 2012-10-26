@@ -24,16 +24,14 @@ Im Abschnitt Source Repository wird die Url des Repositories eingetragen, in wel
 
 ![Source Repository](http://phmlabs.com/livetest/Plan/LiveTest2%20Bamboo%20Plan%20Source%20Repository.png)
 
+Abschließend kann die Aufrufstrategie bestimmt werden. 
+![Aufruf Strategie](http://phmlabs.com/livetest/Plan/LiveTest2%20Bamboo%20Plan%20Build%20Strategy.png)
 
+# Einen Task erstellen
 
-
-Click Create Plan in the menu bar, and then Create a New Plan.
-
-Every plan belongs to a project. We don't have a project yet, so choose Project > New Project, and enter details for both the project and plan.
-
-# Einen Job anlegen
+Jeder erstelle Plan enthält bereits einen Job, dem ein Ant-Task hinzugefügt werden kann. Hier sind lediglich Ant-Ziel und Ant-Konfiguration einzutragen sowie das Verzeichnis für die Testergebnisse, das bereits in der Konfiguration von LiveTest2 angegeben wurde.
+![Ant Task](http://phmlabs.com/livetest/Job/LiveTest2%20Bamboo%20Task%20erstellen.png)
 
 Stages "Create Job"
 
-# Einen Task erstellen
 
