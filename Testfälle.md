@@ -9,7 +9,7 @@ Alternativ können Sie natürlich auch LiveTest von github forken, eigene Testf�
 ## Html
 
 * **IdPresent** Überprüft, ob eine bestimmte CSS-Id vorhanden ist.
-* **IncludesAvailable** Überprüft, ob alle inkludierten Dateien auch vorhanden sind. Dies können sowohl CSS-, Bild-, als auch JavaScript-Dateien sein.
+* **[IncludesAvailable](IncludesAvailable)** Überprüft, ob alle inkludierten Dateien auch vorhanden sind. Dies können sowohl CSS-, Bild-, als auch JavaScript-Dateien sein.
 * **RegExNotPresent** Überprüft, ob ein regulärer Ausdruck nicht in einem HTML-Dokument vorkommt.
 * **RegExOccurence** Vergleicht die Anzahl des Vorkommens eines regulären Ausdrucks mit einem definierten Wert.
 * **RegExPresent** Überprüft, ob ein regulärer Ausdruck in einem HTML-Dokument vorkommt.
