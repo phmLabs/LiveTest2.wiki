@@ -56,3 +56,13 @@ Alternativ können Sie natürlich auch LiveTest von github forken, eigene Testf�
 
 * **Valid** Überprüft, ob eine gegebene Sitemap-Datei valide ist.
 * **ValidIndex** Überprüft, ob eine gegebene Index-Sitemap-Datei valide ist.
+
+
+## Post Requests
+### Post-Requests in testsuite konfigurieren
+Es ist möglich - neben normalen GET Requests - HTTP-Requests mit der POST-Methode zu übertragen. Dazu wird anstatt der normalen URL ein JSON-Objekt mit zusätzlichen POST-Parametern konfiguriert. 
+<pre>
+ restApi:
+  Pages:
+   - { url: http://api.example.com/rest/getuser/, post: {key: username, value: 'testuser' } }
+</pre>
