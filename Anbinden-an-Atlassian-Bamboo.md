@@ -6,14 +6,15 @@ Die Steuerung von LiveTest2 kann z.B. über das Werkzeug [Ant](http://ant.apache
 
 `<project name="meinLiveTestProjekt">`<br>
  &nbsp;`<target name="liveTest">`<br>
- &nbsp; &nbsp;`<exec dir="${basedir}" executable="<ANWENDUNGSPFAD>/bin/LiveTest">`<br>
- &nbsp; &nbsp; &nbsp;`<arg line="--config meineKonfiguration.yml"/>`<br>
- &nbsp; &nbsp; &nbsp;`<arg line="--testsuite meineTestsuite.yml"/>`<br>
+ &nbsp; &nbsp;`<exec dir="${basedir}" executable="<ANWENDUNGSPFAD>/bin/livetest">`<br>
+ &nbsp; &nbsp; &nbsp;`<arg line="run"/>`<br>
+ &nbsp; &nbsp; &nbsp;`<arg line="meineTestsuite.yml"/>`<br>
+ &nbsp; &nbsp; &nbsp;`<arg line="meineKonfiguration.yml"/>`<br>
  &nbsp; &nbsp;`</exec>`<br>
  &nbsp;`</target>`<br>
 `</project>`
 
-Anschließend wird das Skript im Repository (z.B. Git, SVN oder CVS) der zu testenden Anwendung abgelegt, z.B. in einem Ordner "Build" im Hauptbverzeichnis der Anwendung.
+Anschließend wird das Skript im Repository (z.B. Git, SVN oder CVS) der zu testenden Anwendung abgelegt, z.B. in einem Ordner "Build" im Hauptverzeichnis der Anwendung.
 
 # Plan anlegen
 
