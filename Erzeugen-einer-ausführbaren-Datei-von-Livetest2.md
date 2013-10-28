@@ -6,4 +6,4 @@ Um ein ausführbares Format zu erzeugen, wird ein Tool namens Box verwendet. Die
 `curl -s http://box-project.org/installer.php | php`
 
 2. Box im livetest2 Verzeichnis ausführen (eventuell muss das Schreiben auf .phar explizit erlaubt werden)
-`php -D phar.readonly=false box.phar build -v`
+`php -d phar.readonly=false box.phar build -v`
